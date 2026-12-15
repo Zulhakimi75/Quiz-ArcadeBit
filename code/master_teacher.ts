@@ -2,7 +2,7 @@
 //  CLASS QUIZ - MASTER (teacher)   micro:bit V2 + Cytron ARCADE:BIT
 //  Editor : https://arcade.makecode.com -> New Project -> JavaScript tab
 //  Needs  : Extensions -> add "radio"
-//  Players: player1_arcadebit.ts, player2_arcadebit.ts ... (up to 8), radio group 50
+//  Players: player1_student.ts, player2_student.ts ... (up to 8), radio group 50
 //
 //  Setup screen : UP/DOWN pick a setting, LEFT/RIGHT change it, A start
 //  During quiz  : A ends answering time   B pause / resume

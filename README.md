@@ -2,6 +2,15 @@
 
 A classroom quiz game for **BBC micro:bit V2 + Cytron ARCADE:BIT**. One ARCADE:BIT is the **teacher (master)** and runs the quiz. Up to **8 ARCADE:BITs are students (players)** who answer over the micro:bit radio. After the last question everyone sees the class ranking.
 
+## Source code
+
+| Board | Program (copy into MakeCode Arcade, JavaScript tab) |
+|---|---|
+| Teacher | [**code/master_teacher.ts**](code/master_teacher.ts) |
+| Student 1 | [**code/player1_student.ts**](code/player1_student.ts) |
+| Student 2 | [**code/player2_student.ts**](code/player2_student.ts) |
+| Students 3–8 | [code/more-players/](code/more-players/) |
+
 | Teacher setup | Question | Student answering | Correct | Class results |
 |---|---|---|---|---|
 | ![](docs/screens/master-setup.png) | ![](docs/screens/master-question.png) | ![](docs/screens/player-press-a.png) | ![](docs/screens/player-correct.png) | ![](docs/screens/master-results.png) |
@@ -21,12 +30,11 @@ A classroom quiz game for **BBC micro:bit V2 + Cytron ARCADE:BIT**. One ARCADE:B
 ## Files
 
 ```
-src/
-  master_arcadebit.ts          teacher ARCADE:BIT
-  players/
-    player1_arcadebit.ts       student 1
-    player2_arcadebit.ts       student 2
-    ...                        up to player8_arcadebit.ts
+code/
+  master_teacher.ts            teacher ARCADE:BIT
+  player1_student.ts           student 1
+  player2_student.ts           student 2
+  more-players/                player3_student.ts ... player8_student.ts
 docs/
   HOW_TO_USE.md                setup: programming the boards
   USER_GUIDE.md                running a quiz (teacher and students)
@@ -34,15 +42,15 @@ docs/
   screens/                     screen images
 ```
 
-The player files are identical except for one line: `const PLAYER = 1` (2, 3 … 8).
+The student files are identical except for one line: `const PLAYER = 1` (2, 3 … 8).
 
 ## Quick start
 
 1. Open **https://arcade.makecode.com** and start a **New Project**.
 2. Click **Extensions** and add **radio**.
-3. Open the **JavaScript** tab, delete everything, and paste in `src/master_arcadebit.ts`.
+3. Open the **JavaScript** tab, delete everything, and paste in `code/master_teacher.ts`.
 4. **Download** to the micro:bit in the teacher's ARCADE:BIT (choose the micro:bit V2 hardware).
-5. Repeat steps 1–4 for each student with `player1_arcadebit.ts`, `player2_arcadebit.ts` and so on.
+5. Repeat steps 1–4 for each student with `player1_student.ts`, `player2_student.ts` and so on.
 6. Switch everything on. The teacher's screen shows how many players are connected. Press **A** to start.
 
 Step-by-step setup: [docs/HOW_TO_USE.md](docs/HOW_TO_USE.md). Running a quiz: [docs/USER_GUIDE.md](docs/USER_GUIDE.md). Technical details: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md).

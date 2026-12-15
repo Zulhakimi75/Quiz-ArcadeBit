@@ -19,7 +19,7 @@ This guide gets every ARCADE:BIT programmed and connected. For running a quiz in
 2. Click **Extensions** (in the toolbox, or ⚙ → Extensions), search **radio** and add it.
    - If it shows up as *radio-broadcast*, that works too.
 3. Click **JavaScript** at the top, select all the code and delete it.
-4. Open `src/master_arcadebit.ts`, copy **everything**, and paste it in.
+4. Open `code/master_teacher.ts`, copy **everything**, and paste it in.
 5. Plug in the teacher's micro:bit → **Download** → choose the **micro:bit V2** hardware.
    - If micro:bit V2 isn't listed, open settings, turn on **Experimental Hardware**, and download again.
 6. Put the micro:bit into the ARCADE:BIT and switch it on. You should see the **Class Quiz** setup screen.
@@ -30,10 +30,10 @@ Repeat Step 1 for every student, using a different file each time:
 
 | Student | File |
 |---|---|
-| 1 | `src/players/player1_arcadebit.ts` |
-| 2 | `src/players/player2_arcadebit.ts` |
+| 1 | `code/player1_student.ts` |
+| 2 | `code/player2_student.ts` |
 | … | … |
-| 8 | `src/players/player8_arcadebit.ts` |
+| 8 | `code/more-players/player8_student.ts` |
 
 When it's switched on, a student's screen turns blue and shows **P1** (or P2 …) with **You're in!**
 

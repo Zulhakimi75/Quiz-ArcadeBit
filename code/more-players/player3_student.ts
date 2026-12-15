@@ -2,7 +2,7 @@
 //  CLASS QUIZ - PLAYER 3 (student)   micro:bit V2 + Cytron ARCADE:BIT
 //  Editor : https://arcade.makecode.com -> New Project -> JavaScript tab
 //  Needs  : Extensions -> add "radio"
-//  Pairs with master_arcadebit.ts (radio group 50)
+//  Pairs with master_teacher.ts (radio group 50)
 //
 //  Arrows : move between the 4 answer tiles      A : lock it in
 //  Every player needs a different PLAYER number (1 to 8).
